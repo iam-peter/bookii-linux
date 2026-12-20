@@ -65,13 +65,12 @@ maker's own file of the firmware the pen has, if the server still offers it.
 "Restore a backup…" puts back what is missing on the pen or differs. What came to
 the pen later stays, and so do its settings, waiting list and usage log.
 
-**What a backup cannot do:** save the firmware chip inside the pen, or revive a pen
-that no longer starts. Over USB the pen shows only its memory card. Other devices,
-such as the M-VAVE FM-1, have a boot mode in their chip through which the firmware
-can be read and written even when it is broken. For the chip in the BOOKii (SONiX
-SN95302) no usable way is known; there are
-[signs of one](https://github.com/jindroush/albituzka/issues/19), but I found no
-description of how to use it.
+**What a backup cannot do:** save the whole firmware chip inside the pen, or revive
+a pen that no longer starts. Other devices, such as the M-VAVE FM-1, have a boot
+mode in their chip through which the firmware can be read and written even when it
+is broken. The chip in the BOOKii (SONiX SN95302) seems to have
+[something like it](https://github.com/jindroush/albituzka/issues/19), but I found
+neither a description nor a program for it.
 
 So there is one way back after an update, and only for a pen that still starts:
 "Put firmware … back, too" (`bookii restore --firmware`) hands the pen the old
@@ -157,6 +156,12 @@ Server, no login needed:
 Firmware: at 0x100 the chip's name backwards, at 0x108 the number of modules, from
 0x10a one 16-byte entry each, with the sum of the module's 16-bit words (layout from
 [Albituzka](https://github.com/jindroush/albituzka)).
+
+The file is a plain image of the pen's 16 MB flash chip. At 0x246000 it holds a CD
+image with the Windows and macOS programs, which the pen shows as a second, read-only
+USB drive; `imageisoV92.iso` goes to the same place. So this part of the chip can be
+read over USB: on a pen with firmware 62 and image 92 it was identical to the maker's
+files. The program before it cannot be read that way.
 
 Videos: the pen is a Bluetooth LE device named BOOKii with service `fff0`. It sends
 the address as notifications of characteristic `fff1`: `AA`, number of parts, part
