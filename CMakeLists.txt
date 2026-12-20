@@ -15,7 +15,7 @@ set(CMAKE_INSTALL_RPATH_USE_LINK_PATH ON)
 # Lay QML modules out by URI so qmllint and qmlls find them (as igitt does)
 set(QT_QML_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/qml)
 
-# The controls' style and the themes, taken unchanged from igitt
+# The controls' style, taken from igitt with only its light and dark themes
 # (IgittStyle, see style/ and docs/THEMES.md there).
 add_subdirectory(style)
 

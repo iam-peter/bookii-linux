@@ -66,12 +66,6 @@ qt_add_qml_module(igitt_style
         images/x.svg
         themes/light.json
         themes/dark.json
-        themes/alucard.json
-        themes/dracula.json
-        themes/catppuccin-latte.json
-        themes/catppuccin-frappe.json
-        themes/catppuccin-macchiato.json
-        themes/catppuccin-mocha.json
 )
 target_include_directories(igitt_style PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(igitt_style PUBLIC Qt6::Gui Qt6::Qml Qt6::Quick Qt6::QuickControls2)

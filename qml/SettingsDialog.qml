@@ -24,36 +24,13 @@ Dialog {
         rowSpacing: Styles.Primitives.spacing.sp100
 
         Label { text: qsTr("Theme") }
-        // The system's light or dark, then every theme by name
         ComboBox {
             Layout.fillWidth: true
             textRole: "name"
             valueRole: "id"
-            model: [{id: "system", name: qsTr("System")}].concat(Styles.Themes.available)
+            model: [{id: "system", name: qsTr("System")}, {id: "light", name: qsTr("Light")}, {id: "dark", name: qsTr("Dark")}]
             currentIndex: count > 0 ? Math.max(0, indexOfValue(Styles.Themes.theme)) : -1
             onActivated: Styles.Themes.theme = currentValue
-        }
-
-        Item { implicitWidth: 1; implicitHeight: 1 }
-        ColumnLayout {
-            Layout.fillWidth: true
-            Hint {
-                Layout.fillWidth: true
-                text: qsTr("These are igitt's themes. Your own go in %1 as JSON files and are read again whenever they change.")
-                          .arg(Styles.Themes.folder)
-            }
-            Label {
-                Layout.fillWidth: true
-                visible: Styles.Themes.errors.length > 0
-                wrapMode: Text.Wrap
-                color: Theme.s.danger_default
-                text: Styles.Themes.errors.join("\n")
-            }
-            Button {
-                text: qsTr("Open the theme folder")
-                styles: [Styles.ButtonStyle.small]
-                onClicked: Qt.openUrlExternally(Styles.Themes.openFolder())
-            }
         }
 
         Label { text: qsTr("Interface font") }

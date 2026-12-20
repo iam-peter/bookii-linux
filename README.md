@@ -17,7 +17,7 @@ pen: a window and a command line in one program.
 </picture>
 
 Built with Qt 6 (C++ and Qt Quick). The look comes from igitt: its Qt Quick
-Controls style, themes, fonts and icons, as in cache, reckon and unravel.
+Controls style, light and dark themes, fonts and icons, as in cache, reckon and unravel.
 
 ## Install
 
@@ -121,7 +121,7 @@ browser. Bluetooth has to be switched on.
 | `src/cli.cpp` | the command line |
 | `src/penmanager.*`, `src/rowmodel.*` | what the window needs: background work, lists |
 | `qml/` | the window |
-| `style/` | igitt's style, unchanged; take a newer one over by copying `igitt/src/style` |
+| `style/` | igitt's style with only its light and dark themes; otherwise unchanged |
 | `tests/` | tests with a simulated pen, a local server and a stand-in for BlueZ |
 
 Run the tests, which never touch a real pen:
