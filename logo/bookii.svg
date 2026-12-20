@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- A pen that speaks, on an open book. Drawn for this program; not the
+       logo of the pen's maker. -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#2c2c2a"/>
+  <path d="M128 206 C104 188 76 184 46 188 V142 M128 206 C152 188 180 184 210 188 V142" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 170 L106 132 V66 A22 22 0 0 1 150 66 V132 Z" fill="#ef9f27"/>
+  <circle cx="128" cy="84" r="9" fill="#2c2c2a"/>
+  <path d="M74 112 A44 44 0 0 1 74 60 M182 112 A44 44 0 0 0 182 60" fill="none" stroke="#5dcaa5" stroke-width="14" stroke-linecap="round"/>
+</svg>

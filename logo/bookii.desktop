@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=BOOKii
+GenericName=Audio Pen Manager
+Comment=Manage the content of a BOOKii pen
+Comment[de]=Inhalte des BOOKii-Hörstifts verwalten
+Exec=bookii
+Icon=bookii
+Terminal=false
+Categories=Education;
+Keywords=pen;book;audio;Hörstift;
+StartupWMClass=bookii
