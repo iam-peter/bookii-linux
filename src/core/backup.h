@@ -11,7 +11,7 @@
 //   firmwareV62.bin   the maker's file of the firmware the pen had
 //   backup.json       the checksum of every file; written last
 //
-// The firmware chip inside the pen cannot be read over USB. The maker's file
+// The firmware chip inside the pen cannot be read whole over USB. The maker's file
 // of the same version is the nearest thing, if the server still has it.
 // Throws BookiiError.
 class Backup
